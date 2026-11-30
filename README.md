@@ -1,12 +1,12 @@
 # Classic Computer Science & Robotics Books
 
-**Live site:** https://leelening.github.io/computer_science_books/
+**Live site:** https://leelening.github.io/books/
 
 A short, curated list of classic computer science and robotics books, with links to where you can read each one.
 
 Three rules:
 
-1. **Links only, rights respected.** No PDFs or other files are stored in this repository. A "Read free" link is added only when the copy is published by the rights holder — the author's own site, the publisher, or an open-access licence (CC BY-NC etc.). Never mirrors, never "found" PDFs. Every other entry links to the publisher's page and Open Library. If you hold rights to a linked work and want the link removed, [open an issue](https://github.com/leelening/computer_science_books/issues/new) and it will be taken down promptly.
+1. **Links only, rights respected.** No PDFs or other files are stored in this repository. A "Read free" link is added only when the copy is published by the rights holder — the author's own site, the publisher, or an open-access licence (CC BY-NC etc.). Never mirrors, never "found" PDFs. Every other entry links to the publisher's page and Open Library. If you hold rights to a linked work and want the link removed, [open an issue](https://github.com/leelening/books/issues/new) and it will be taken down promptly.
 2. **Classics only.** Books that have stayed in print, gone through editions, and are what practitioners actually recommend. Being new or popular is not enough.
 3. **Computer science and robotics**, plus the mathematics and control theory that underpin them.
 
@@ -21,7 +21,7 @@ A GitHub Action then:
 - labels it `needs-review` if it's borderline; a maintainer adds the `approved` label to include it,
 - closes it if it's out of scope (fiction, non-technical) or clearly not a classic.
 
-You can also open the [issue form](https://github.com/leelening/computer_science_books/issues/new?template=add-book.yml) directly, or send a pull request editing `books.json`.
+You can also open the [issue form](https://github.com/leelening/books/issues/new?template=add-book.yml) directly, or send a pull request editing `books.json`.
 
 ### What counts as a classic?
 

@@ -1,6 +1,6 @@
 import { assessBook, isDuplicate, TOPICS } from "./scripts/quality-gate.js";
 
-const REPO = "leelening/computer_science_books";
+const REPO = "leelening/books";
 const OL_SEARCH = "https://openlibrary.org/search.json";
 const OL_FIELDS = "key,title,author_name,first_publish_year,edition_count,publisher,subject,ratings_average,ratings_count,readinglog_count,want_to_read_count,number_of_pages_median,cover_i,isbn";
 

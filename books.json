@@ -1,6 +1,6 @@
 {
   "$schema": "./books.schema.json",
-  "updated": "2026-10-01",
+  "updated": "2026-12-02",
   "books": [
     {
       "id": "introduction-to-algorithms",
@@ -1650,7 +1650,8 @@
       "isbn": [
         "9780521833783",
         "0521833787"
-      ]
+      ],
+      "cover": 8633062
     },
     {
       "id": "numerical-optimization",
